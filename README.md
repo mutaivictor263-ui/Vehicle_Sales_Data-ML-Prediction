@@ -109,3 +109,12 @@ Cross-validation was also applied to improve reliability.
 ---
 
 ## Project Structure
+
+
+---
+
+##  How to Run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook car_p.ipynb
